@@ -15,26 +15,26 @@ from selenium.common.exceptions import TimeoutException
 
 # ---------------- URLS ----------------
 BASE_URL = [
-  "https://www.shiksha.com/college/aditya-engineering-college-east-godavari-38011",
-  "https://www.shiksha.com/college/institute-of-engineering-and-technology-iet-dr-a-p-j-abdul-kalam-technical-university-lucknow-24137",
-  "https://www.shiksha.com/university/mewar-university-rajasthan-other-30805",
-  "https://www.shiksha.com/college/k-s-r-m-college-of-engineering-kadapa-20424",
-  "https://www.shiksha.com/university/vit-bhopal-university-54374",
-  "https://www.shiksha.com/college/shri-guru-gobind-singhji-institute-of-engineering-and-technology-nanded-21167",
-  "https://www.shiksha.com/college/kiit-school-of-computer-engineering-kalinga-institute-of-industrial-technology-bhubaneswar-52123",
-  "https://www.shiksha.com/college/mec-muthiammal-engineering-college-namakkal-42543",
-  "https://www.shiksha.com/university/sage-university-indore-56185",
-  "https://www.shiksha.com/university/calcutta-university-kolkata-24674",
-  "https://www.shiksha.com/college/christ-the-king-engineering-college-coimbatore-37517",
-  "https://www.shiksha.com/university/jharkhand-rai-university-ranchi-42948",
-  "https://www.shiksha.com/college/d-m-i-engineering-college-kanyakumari-61729",
-  "https://www.shiksha.com/college/lakireddy-bali-reddy-college-of-engineering-krishna-20498",
-  "https://www.shiksha.com/college/st-peter-s-engineering-college-medchal-hyderabad-36141",
-  "https://www.shiksha.com/college/pune-institute-of-computer-technology-society-for-computer-technology-and-research-pune-satara-road-3715",
-  "https://www.shiksha.com/college/rustamji-institute-of-technology-gwalior-47509",
-  "https://www.shiksha.com/college/school-of-computer-science-upes-dehradun-46215",
-  "https://www.shiksha.com/university/srm-institute-of-science-and-technology-chennai-ramapuram-campus-51992",
-  "https://www.shiksha.com/college/sal-education-sola-road-ahmedabad-48747",
+  "https://www.shiksha.com/university/shri-rawatpura-sarkar-university-raipur-70179",
+  "https://www.shiksha.com/university/ccsu-chaudhary-charan-singh-university-meerut-19694",
+  "https://www.shiksha.com/college/abacus-institute-of-engineering-and-management-hooghly-47775",
+  "https://www.shiksha.com/college/nm-institute-of-engineering-and-technology-bhubaneswar-21969",
+  "https://www.shiksha.com/university/jagannath-university-jaipur-40379",
+  "https://www.shiksha.com/college/omdayal-group-of-institutions-howrah-34757",
+  "https://www.shiksha.com/college/rameshwaram-institute-of-technology-and-management-lucknow-37442",
+  "https://www.shiksha.com/college/annamacharya-institute-of-technology-and-sciences-renigunta-tirupati-46601",
+  "https://www.shiksha.com/college/nitra-technical-campus-ghaziabad-34650",
+  "https://www.shiksha.com/college/symbiosis-international-university-s-set-symbiosis-entrance-test-undergraduate-degree-programmes-telangana-rangareddy-hyderabad-48602",
+  "https://www.shiksha.com/college/dhanalakshmi-college-of-engineering-tambaram-sanatorium-chennai-38146",
+  "https://www.shiksha.com/college/institute-of-technology-and-management-lucknow-47435",
+  "https://www.shiksha.com/college/kmct-college-of-engineering-kozhikode-60433",
+  "https://www.shiksha.com/university/kurukshetra-university-24587",
+  "https://www.shiksha.com/college/bharati-vidyapeeth-s-college-of-engineering-kolhapur-24993",
+  "https://www.shiksha.com/college/phonics-university-haridwar-37633",
+  "https://www.shiksha.com/college/government-engineering-college-daman-daman-diu-66617",
+  "https://www.shiksha.com/college/kkr-and-ksr-institute-of-technology-and-sciences-kits-guntur-46563",
+  "https://www.shiksha.com/college/dairy-science-college-bangalore-hebbal-51552",
+  "https://www.shiksha.com/university/imu-imu-vizag-indian-maritime-university-visakhapatnam-51901",
 ]
 
 
@@ -9243,7 +9243,7 @@ def parse_faq_scholarships_section(driver, URLS):
 def scrape_mba_colleges():
     driver = create_driver()
     all_data = []
-    c_count =221
+    c_count =641
 
     try:
         for base_url in BASE_URL:
