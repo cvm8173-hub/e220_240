@@ -15,26 +15,26 @@ from selenium.common.exceptions import TimeoutException
 
 # ---------------- URLS ----------------
 BASE_URL = [
-  "https://www.shiksha.com/university/shri-rawatpura-sarkar-university-raipur-70179",
-  "https://www.shiksha.com/university/ccsu-chaudhary-charan-singh-university-meerut-19694",
-  "https://www.shiksha.com/college/abacus-institute-of-engineering-and-management-hooghly-47775",
-  "https://www.shiksha.com/college/nm-institute-of-engineering-and-technology-bhubaneswar-21969",
-  "https://www.shiksha.com/university/jagannath-university-jaipur-40379",
-  "https://www.shiksha.com/college/omdayal-group-of-institutions-howrah-34757",
-  "https://www.shiksha.com/college/rameshwaram-institute-of-technology-and-management-lucknow-37442",
-  "https://www.shiksha.com/college/annamacharya-institute-of-technology-and-sciences-renigunta-tirupati-46601",
-  "https://www.shiksha.com/college/nitra-technical-campus-ghaziabad-34650",
-  "https://www.shiksha.com/college/symbiosis-international-university-s-set-symbiosis-entrance-test-undergraduate-degree-programmes-telangana-rangareddy-hyderabad-48602",
-  "https://www.shiksha.com/college/dhanalakshmi-college-of-engineering-tambaram-sanatorium-chennai-38146",
-  "https://www.shiksha.com/college/institute-of-technology-and-management-lucknow-47435",
-  "https://www.shiksha.com/college/kmct-college-of-engineering-kozhikode-60433",
-  "https://www.shiksha.com/university/kurukshetra-university-24587",
-  "https://www.shiksha.com/college/bharati-vidyapeeth-s-college-of-engineering-kolhapur-24993",
-  "https://www.shiksha.com/college/phonics-university-haridwar-37633",
-  "https://www.shiksha.com/college/government-engineering-college-daman-daman-diu-66617",
-  "https://www.shiksha.com/college/kkr-and-ksr-institute-of-technology-and-sciences-kits-guntur-46563",
-  "https://www.shiksha.com/college/dairy-science-college-bangalore-hebbal-51552",
-  "https://www.shiksha.com/university/imu-imu-vizag-indian-maritime-university-visakhapatnam-51901",
+  "https://www.shiksha.com/college/university-department-of-information-and-communication-technology-mgm-university-aurangabad-153361",
+  "https://www.shiksha.com/college/devi-mahalaxmi-college-of-engineering-technology-mumbai-228573",
+  "https://www.shiksha.com/college/sjcet-st-joseph-s-college-of-engineering-and-technology-kottayam-36625",
+  "https://www.shiksha.com/college/ghousia-college-of-engineering-ramanagara-71711",
+  "https://www.shiksha.com/college/gojan-school-of-business-and-technology-edapalayam-chennai-42588",
+  "https://www.shiksha.com/college/muslim-association-college-of-engineering-venjaramoodu-thiruvananthapuram-60545",
+  "https://www.shiksha.com/college/loknete-gopinathji-munde-institute-of-engineering-education-research-nashik-59881",
+  "https://www.shiksha.com/university/sanskaram-university-jhajjar-231934",
+  "https://www.shiksha.com/college/university-college-of-engineering-panruti-anna-university-cuddalore-61745",
+  "https://www.shiksha.com/university/madhav-university-rajasthan-other-42549",
+  "https://www.shiksha.com/college/rajasthan-engineering-college-jaipur-42308",
+  "https://www.shiksha.com/college/avanthi-s-scientific-technological-and-research-academy-hayat-nagar-hyderabad-46582",
+  "https://www.shiksha.com/college/sushila-devi-bansal-college-of-engineering-indore-43354",
+  "https://www.shiksha.com/college/bhubaneswar-institute-of-technology-62313",
+  "https://www.shiksha.com/college/agmr-college-of-engineering-and-technology-agmr-hubli-49359",
+  "https://www.shiksha.com/college/y-s-r-engineering-college-yogi-vemana-university-andhra-pradesh-other-58625",
+  "https://www.shiksha.com/college/visvesvaraya-technological-university-chickaballapur-chikballpura-201929",
+  "https://www.shiksha.com/college/mahant-bachittar-singh-college-of-engineering-and-technology-jammu-22762",
+  "https://www.shiksha.com/college/shree-swaminarayan-institute-of-technology-gandhinagar-60185",
+  "https://www.shiksha.com/college/maharaja-agrasen-college-of-engineering-and-technology-amroha-63897",
 ]
 
 
@@ -9243,7 +9243,7 @@ def parse_faq_scholarships_section(driver, URLS):
 def scrape_mba_colleges():
     driver = create_driver()
     all_data = []
-    c_count =641
+    c_count =1141
 
     try:
         for base_url in BASE_URL:
