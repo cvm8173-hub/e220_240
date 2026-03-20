@@ -15,26 +15,26 @@ from selenium.common.exceptions import TimeoutException
 
 # ---------------- URLS ----------------
 BASE_URL = [
-  "https://www.shiksha.com/college/university-department-of-information-and-communication-technology-mgm-university-aurangabad-153361",
-  "https://www.shiksha.com/college/devi-mahalaxmi-college-of-engineering-technology-mumbai-228573",
-  "https://www.shiksha.com/college/sjcet-st-joseph-s-college-of-engineering-and-technology-kottayam-36625",
-  "https://www.shiksha.com/college/ghousia-college-of-engineering-ramanagara-71711",
-  "https://www.shiksha.com/college/gojan-school-of-business-and-technology-edapalayam-chennai-42588",
-  "https://www.shiksha.com/college/muslim-association-college-of-engineering-venjaramoodu-thiruvananthapuram-60545",
-  "https://www.shiksha.com/college/loknete-gopinathji-munde-institute-of-engineering-education-research-nashik-59881",
-  "https://www.shiksha.com/university/sanskaram-university-jhajjar-231934",
-  "https://www.shiksha.com/college/university-college-of-engineering-panruti-anna-university-cuddalore-61745",
-  "https://www.shiksha.com/university/madhav-university-rajasthan-other-42549",
-  "https://www.shiksha.com/college/rajasthan-engineering-college-jaipur-42308",
-  "https://www.shiksha.com/college/avanthi-s-scientific-technological-and-research-academy-hayat-nagar-hyderabad-46582",
-  "https://www.shiksha.com/college/sushila-devi-bansal-college-of-engineering-indore-43354",
-  "https://www.shiksha.com/college/bhubaneswar-institute-of-technology-62313",
-  "https://www.shiksha.com/college/agmr-college-of-engineering-and-technology-agmr-hubli-49359",
-  "https://www.shiksha.com/college/y-s-r-engineering-college-yogi-vemana-university-andhra-pradesh-other-58625",
-  "https://www.shiksha.com/college/visvesvaraya-technological-university-chickaballapur-chikballpura-201929",
-  "https://www.shiksha.com/college/mahant-bachittar-singh-college-of-engineering-and-technology-jammu-22762",
-  "https://www.shiksha.com/college/shree-swaminarayan-institute-of-technology-gandhinagar-60185",
-  "https://www.shiksha.com/college/maharaja-agrasen-college-of-engineering-and-technology-amroha-63897",
+  "https://www.shiksha.com/college/avanthi-institute-of-engineering-and-technology-andhra-pradesh-other-61127",
+  "https://www.shiksha.com/college/sri-krishna-institute-of-technology-kanchipuram-148219",
+  "https://www.shiksha.com/college/rgukt-srikakulam-188323",
+  "https://www.shiksha.com/college/shaheed-udham-singh-group-of-institutions-mohali-24386",
+  "https://www.shiksha.com/college/college-of-agriculture-bijapur-university-of-agricultural-sciences-dharwad-60594",
+  "https://www.shiksha.com/college/all-saints-college-of-engineering-bhopal-61935",
+  "https://www.shiksha.com/college/sai-rajeswari-institute-of-technology-kadapa-70899",
+  "https://www.shiksha.com/college/lachoo-memorial-college-of-science-and-technology-jodhpur-20495",
+  "https://www.shiksha.com/college/jit-jaya-institute-of-technology-tiruvallur-chennai-tiruvallur-53751",
+  "https://www.shiksha.com/college/vathsalya-group-of-institutions-telangana-other-68415",
+  "https://www.shiksha.com/college/karaikudi-institute-of-technology-and-karaikudi-institute-of-management-72609",
+  "https://www.shiksha.com/college/kalinga-institute-of-engineering-and-technology-orissa-other-101149",
+  "https://www.shiksha.com/college/pw-institute-of-innovation-pune-hadapsar-241548",
+  "https://www.shiksha.com/college/vishwa-bharathi-college-of-engineering-ranga-reddy-25329",
+  "https://www.shiksha.com/college/shrinathji-institute-of-technology-and-engineering-site-college-rajasthan-other-42374",
+  "https://www.shiksha.com/college/ranippettai-engineering-college-vellore-43177",
+  "https://www.shiksha.com/college/sanjivani-group-of-institutes-ahmednagar-214781",
+  "https://www.shiksha.com/college/haryana-college-of-technology-and-management-hctm-kaithal-23658",
+  "https://www.shiksha.com/college/vijaya-krishna-institute-of-technology-and-sciences-shamshabad-hyderabad-43225",
+  "https://www.shiksha.com/college/aishwarya-college-of-engineering-and-technology-erode-54257",
 ]
 
 
@@ -9243,7 +9243,7 @@ def parse_faq_scholarships_section(driver, URLS):
 def scrape_mba_colleges():
     driver = create_driver()
     all_data = []
-    c_count =1141
+    c_count =1941
 
     try:
         for base_url in BASE_URL:
